@@ -1,11 +1,370 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
 <head>
-     <title> MI PAGINA WEB ERNESTO </title>
-	 </head>
-	 <body>
-	 <h1> HOLA COMPAÑEROS ESTA ES MI WEB </h1>
-	 <p> Explico como arranque cobn esto </p>
-	 
-</body>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explora el Mundo</title>
 
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f8fb;
+    color:#333;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#00b4d8;
+    color:white;
+    cursor:pointer;
+    font-size:1rem;
+}
+
+.btn:hover{
+    background:#0096c7;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.titulo h2{
+    color:#0077b6;
+    font-size:2.5rem;
+}
+
+.destinos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#0077b6;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.paquetes{
+    background:#0077b6;
+    color:white;
+}
+
+.paquete-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.paquete{
+    background:white;
+    color:#333;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.precio{
+    font-size:2rem;
+    color:#0077b6;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,select,textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+<div class="logo">✈️ FLORENCIA CEREIGIDO</div>
+
+<ul>
+<li><a href="#destinos">Destinos</a></li>
+<li><a href="#galeria">Galería</a></li>
+<li><a href="#paquetes">Paquetes</a></li>
+<li><a href="#reservas">Reservas</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>Descubre Lugares Inolvidables</h1>
+
+<p>
+Viaja a los destinos más increíbles del planeta y vive experiencias únicas.
+</p>
+
+<button class="btn" onclick="scrollToSection()">
+Ver Destinos
+</button>
+</div>
+
+</header>
+
+<section id="destinos">
+
+<div class="titulo">
+<h2>Destinos Populares</h2>
+</div>
+
+<div class="destinos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1" alt="">
+<div class="card-content">
+<h3>París</h3>
+<p>La ciudad del amor, arte y gastronomía.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf" alt="">
+<div class="card-content">
+<h3>Tokio</h3>
+<p>Tecnología, cultura y tradición en una sola ciudad.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21" alt="">
+<div class="card-content">
+<h3>Maldivas</h3>
+<p>Playas paradisíacas y aguas cristalinas.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<div class="titulo">
+<h2>Galería de Viajes</h2>
+</div>
+
+<div class="galeria">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e">
+</div>
+
+</section>
+
+<section id="paquetes" class="paquetes">
+
+<div class="titulo">
+<h2>Paquetes Turísticos</h2>
+</div>
+
+<div class="paquete-grid">
+
+<div class="paquete">
+<h3>Europa Clásica</h3>
+<div class="precio">US$ 1.999</div>
+<p>10 días - París, Roma y Madrid.</p>
+</div>
+
+<div class="paquete">
+<h3>Asia Premium</h3>
+<div class="precio">US$ 2.899</div>
+<p>12 días - Tokio, Seúl y Bangkok.</p>
+</div>
+
+<div class="paquete">
+<h3>Caribe Soñado</h3>
+<div class="precio">US$ 1.499</div>
+<p>7 días todo incluido.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="reservas">
+
+<div class="titulo">
+<h2>Reserva tu Viaje</h2>
+</div>
+
+<form onsubmit="reservar(event)">
+
+<input type="text" placeholder="Nombre completo" required>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<select required>
+<option value="">Seleccione destino</option>
+<option>París</option>
+<option>Tokio</option>
+<option>Maldivas</option>
+</select>
+
+<input type="date" required>
+
+<textarea placeholder="Comentarios adicionales"></textarea>
+
+<button class="btn">
+Reservar Ahora
+</button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 FLORENCIA CEREIGIDO</p>
+</footer>
+
+<script>
+
+function reservar(e){
+    e.preventDefault();
+    alert("¡Reserva enviada correctamente!");
+}
+
+function scrollToSection(){
+    document.getElementById("destinos")
+    .scrollIntoView({behavior:"smooth"});
+}
+
+</script>
+
+</body>
 </html>
